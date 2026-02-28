@@ -1,0 +1,12 @@
+.gradle/
+build/
+
+*.db
+*.mv.db
+*.trace.db
+
+.pokemon_jwt_secret
+
+.vscode/
+
+*.log
